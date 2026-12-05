@@ -1141,8 +1141,6 @@
                                 <p class="project_name_sub font_w_font_s1">HTTP Request Testing</p>
                             </div>
 
-
-
                         </div>
 
                         <div class="content_main2">
@@ -1286,6 +1284,22 @@
                                 </a>
                                 <h4 class="project_name font_w_font_s">JMeter API Testing</h4>
                                 <p class="project_name_sub font_w_font_s1">REST API Testing with JMeter</p>
+                            </div>
+
+                            <div class="">
+                                <a href="#popup18">
+                                    <div class="content_portfolio">
+                                        <div class="content-overlay"></div>
+                                        <img class="content-image" src="assets/images/database.jpg"
+                                            alt="Retail Order Management Database ER Diagram">
+                                        <div class="content-details fadeIn-bottom">
+                                            <h3 class="content-title">Retail Order Management Database</h3>
+                                            <p class="content-text">MySQL Database Design &amp; SQL Testing</p>
+                                        </div>
+                                    </div>
+                                </a>
+                                <h4 class="project_name font_w_font_s">Retail Order Management</h4>
+                                <p class="project_name_sub font_w_font_s1">MySQL Database Testing</p>
                             </div>
                            
                         </div>
@@ -3316,6 +3330,167 @@
     
                 <button class="download_cv view_project font_w_font_s"
                     onClick="window.open('https://github.com/meemmahmuda/DNCC-BlazeMeter-Performance-Test', '_blank');">
+                    <i class="ri-eye-line"></i> View Test Documentation
+                </button>
+    
+            </div>
+        </div>
+    </div>
+
+    <div id="popup18" class="overlay_gallery">
+        <div class="popup_gallery">
+            <a class="close" href="#">&times;</a>
+    
+            <div id="cbwrap">
+    
+                <div class="corporate_main">
+                    <div class="corporate_sub">
+                        <h3 class="project_name corp font_w_font_s">
+                            Retail Order Management Database
+                        </h3>
+                        <p class="project_name_sub font_w_font_s1">
+                            Database Design &amp; SQL Testing | MySQL
+                        </p>
+                    </div>
+    
+                    <div class="cuberto_main">
+                        <p class="created_by">Tested By:</p>
+                        <p class="cuberto">Mahmuda Binte Sayeed</p>
+                    </div>
+    
+                    <div class="cuberto_main">
+                        <p class="created_by">Tool:</p>
+                        <p class="cuberto">MySQL 8.0 &amp; MySQL Workbench</p>
+                    </div>
+                </div>
+    
+                <p class="project_name_sub font_w_font_s1">
+                    Testing Types
+                </p>
+    
+                <h4 style="color: #a2a2a2;">
+                    Database Testing, SQL Query Testing, Constraint Testing,
+                    Data Integrity Testing, Data Quality Validation
+                    &amp; Transaction Testing
+                </h4>
+    
+                <p class="project_name_sub font_w_font_s1">
+                    Database Under Test
+                </p>
+    
+                <h4 style="color: #a2a2a2;">
+                    Retail Order Management Database (retail_order_management)
+                </h4>
+    
+                <p class="project_name_sub font_w_font_s1">
+                    Test Scenarios Covered
+                </p>
+    
+                <h4 style="color: #a2a2a2;">
+                    JOIN Queries, Aggregation &amp; Grouping, Subqueries,
+                    Data Quality Checks, Constraint Violation Tests,
+                    Foreign Key Validation, Cascade Delete Verification
+                    &amp; Transaction Rollback
+                </h4>
+    
+                <p class="project_name_sub font_w_font_s1">
+                    Tools &amp; Technologies
+                </p>
+    
+                <h4 style="color: #a2a2a2;">
+                    MySQL 8.0, MySQL Workbench, SQL, ER Diagram,
+                    Indexes, Views &amp; Constraints
+                </h4>
+    
+                <p class="project_name_sub font_w_font_s1">
+                    Database Details
+                    </h4>
+    
+                <h4 style="color: #a2a2a2;">
+                    Tables: 6 (Customers, Categories, Products, Orders, Order Items, Payments)<br>
+                    View: 1 (Order Summary)<br>
+                    Indexes: 5<br>
+                    SQL Queries: 17<br>
+                    Constraint Tests: 13
+                </h4>
+    
+                <p class="blandit_text font_w_font_s1">
+                    A MySQL database project developed to practice and
+                    demonstrate database design and database testing for a
+                    retail order management system, covering customers,
+                    products, orders, order items and payments.
+    
+                    <br><br>
+    
+                    <strong>Database Design:</strong><br>
+                    Designed a normalized 6-table schema with primary keys,
+                    foreign keys, indexes and a reporting view, and created
+                    an ER diagram to show the relationships between tables.
+    
+                    <br><br>
+    
+                    <strong>Data Integrity Rules:</strong><br>
+                    Applied UNIQUE, NOT NULL, CHECK and ENUM constraints to
+                    prevent duplicate emails, negative prices, negative stock,
+                    zero quantities and invalid status values.
+    
+                    <br><br>
+    
+                    <strong>SQL Query Testing:</strong><br>
+                    Wrote and executed 17 SQL queries using INNER JOIN,
+                    LEFT JOIN, multi-table JOIN, GROUP BY, HAVING, subqueries,
+                    IN, BETWEEN, CASE, aggregate functions and date functions
+                    to verify business reports such as sales by order status,
+                    quantity sold per product and monthly order value.
+    
+                    <br><br>
+    
+                    <strong>Data Quality Validation:</strong><br>
+                    Ran validation queries to detect duplicate customer emails,
+                    orders without payment records and invalid stock values.
+                    All checks returned zero invalid records. Also verified
+                    that payment amounts match the calculated order totals.
+    
+                    <br><br>
+    
+                    <strong>Constraint (Negative) Testing:</strong><br>
+                    Executed 13 negative test cases that intentionally insert
+                    or delete invalid data, and confirmed that MySQL rejected
+                    each one with the expected error, including duplicate
+                    entries, CHECK violations and foreign key failures.
+    
+                    <br><br>
+    
+                    <strong>Referential Integrity:</strong><br>
+                    Verified that a customer with existing orders cannot be
+                    deleted, and that deleting an order automatically removes
+                    its order items through ON DELETE CASCADE.
+    
+                    <br><br>
+    
+                    <strong>Transaction Testing:</strong><br>
+                    Updated product stock inside a transaction and used
+                    ROLLBACK to confirm that the original data was restored
+                    correctly.
+    
+                    <br><br>
+    
+                    <strong>Key Learning Outcomes:</strong><br>
+                    Database design, ER diagrams, SQL JOINs, aggregation,
+                    subqueries, constraints, data quality validation,
+                    negative testing, referential integrity, indexes,
+                    views and transaction handling.
+    
+                    <br><br>
+    
+                </p>
+    
+                <h3 class="project_name corp font_w_font_s">
+                    Retail Order Management Database
+                </h3>
+    
+                <button class="download_cv view_project font_w_font_s"
+                    onClick="window.open('https://github.com/meemmahmuda/MySQL-Database-Design-Testing-Retail-Order-Management-System', '_blank');">
                     <i class="ri-eye-line"></i> View Test Documentation
                 </button>
     
